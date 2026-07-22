@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyDrawzer — Multidisciplinary Software Studio & Digital Solutions</title>
+  <meta name="description" content="KeyDrawzer is a multidisciplinary software development studio engineering high-performance mobile applications, enterprise analytics platforms, fuzzy-matching engines, and custom SaaS products.">
+  <meta name="keywords" content="KeyDrawzer, software engineering, mobile app development, Quincena app, driver management, report comparison, logistics GIS, Flutter, Next.js, custom software, SaaS studio">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="KeyDrawzer — Multidisciplinary Software Studio">
+  <meta property="og:description" content="Engineering next-generation mobile applications, logistics analytics platforms, and bespoke web solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keydrawzer.com">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Canvas Background -->
+  <canvas id="hero-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" id="nav-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="url(#logo-grad-1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 17L12 22L22 17" stroke="url(#logo-grad-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 12L12 17L22 12" stroke="url(#logo-grad-3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logo-grad-1" x1="2" y1="2" x2="22" y2="12" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1"/>
+                <stop offset="1" stop-color="#06B6D4"/>
+              </linearGradient>
+              <linearGradient id="logo-grad-2" x1="2" y1="17" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8B5CF6"/>
+                <stop offset="1" stop-color="#6366F1"/>
+              </linearGradient>
+              <linearGradient id="logo-grad-3" x1="2" y1="12" x2="22" y2="17" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06B6D4"/>
+                <stop offset="1" stop-color="#10B981"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="brand-text">KEY<span class="brand-highlight">DRAWZER</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#simulators" class="nav-link">Live App Demos</a>
+        <a href="#sandbox" class="nav-link">Matching Engine</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <a href="#estimator" class="nav-link">Scope Estimator</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="status-pill" id="status-pill">
+          <span class="status-dot"></span>
+          <span class="status-text">Studio Operational</span>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" id="nav-cta-btn">Start Project</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-badge">
+        <span class="badge-icon">✨</span>
+        <span>MULTIDISCIPLINARY DIGITAL ENGINEERING STUDIO</span>
+      </div>
+
+      <h1 class="hero-title">
+        We Architect <span class="gradient-text">High-Impact</span> Software, Mobile Apps & Data Engines
+      </h1>
+
+      <p class="hero-subtitle">
+        KeyDrawzer designs and builds enterprise software platforms — from intelligent personal finance mobile apps to fleet logistics analytics systems featuring spatial GIS pricing and automated document parsers.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#products" class="btn btn-gradient btn-lg" id="hero-primary-cta">
+          <span>Explore Products & Demos</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#estimator" class="btn btn-glass btn-lg" id="hero-secondary-cta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          <span>Calculate Project Scope</span>
+        </a>
+      </div>
+
+      <!-- Hero Metrics -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-number" data-target="1316" id="stat-visits">0</div>
+          <div class="stat-label">Tracked Delivery Visits</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="12038" data-prefix="$" id="stat-monto">$0</div>
+          <div class="stat-label">Reported Audit Volume</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="99" data-suffix="%" id="stat-uptime">0%</div>
+          <div class="stat-label">System Availability</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="100" data-suffix="%" id="stat-custom">0%</div>
+          <div class="stat-label">Custom Codebase Delivery</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="section products-section" id="products">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">FLAGSHIP ECOSYSTEM</div>
+        <h2 class="section-title">Built by KeyDrawzer</h2>
+        <p class="section-subtitle">Real-world applications delivering value to users, logistics networks, and business leaders.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Product 1: Driver Management / Comparador de Reportes -->
+        <div class="product-card featured-card" id="card-driver-management">
+          <div class="product-content">
+            <div class="card-badge-row">
+              <span class="badge badge-cyan">ENTERPRISE LOGISTICS & AUDIT</span>
+              <a href="https://drivermanagement.keydrawzer.com" target="_blank" class="live-domain-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+                <span>drivermanagement.keydrawzer.com</span>
+              </a>
+            </div>
+
+            <h3 class="product-title">Driver Management & Report Comparator</h3>
+            <p class="product-desc">
+              An enterprise fleet management & report comparison platform engineered for distribution networks, driver route verification, automated visit audits, pricing compliance, and discrepancy detection.
+            </p>
+
+            <div class="metrics-mini-grid">
+              <div class="metric-mini">
+                <span class="mini-val">1,316</span>
+                <span class="mini-lbl">Tracked Visits</span>
+              </div>
+              <div class="metric-mini">
+                <span class="mini-val">$12,038.00</span>
+                <span class="mini-lbl">Reported Volume</span>
+              </div>
+              <div class="metric-mini">
+                <span class="mini-val">24</span>
+                <span class="mini-lbl">Audit Checks</span>
+              </div>
+              <div class="metric-mini">
+                <span class="mini-val">5</span>
+                <span class="mini-lbl">Fleet Drivers</span>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Automated Document Imports:</strong> Processes multi-sheet Excel, CSV, Word, and PDF report files seamlessly.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Discrepancy Engine:</strong> Flags missing distribution points, visit anomalies, and low-price warnings.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Interactive Analytics:</strong> Charts for delivery distributions, driver fatigue, and historical pricing trends.</span>
+              </li>
+            </ul>
+
+            <div class="tech-tags">
+              <span class="tech-tag">Next.js 14</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Leaflet GIS</span>
+              <span class="tech-tag">SQLite Engine</span>
+              <span class="tech-tag">ExcelJS Export</span>
+            </div>
+
+            <button class="btn btn-outline btn-full modal-trigger" data-modal="modal-driver" id="btn-open-driver-modal">
+              <span>View Specifications & Architecture</span>
+            </button>
+          </div>
+
+          <div class="product-media">
+            <div class="browser-frame">
+              <div class="browser-header">
+                <div class="dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="browser-address">drivermanagement.keydrawzer.com</div>
+              </div>
+              <div class="browser-body">
+                <img src="assets/drivermanagement.png" alt="Driver Management Dashboard Interface" class="media-img" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2: Quincena App -->
+        <div class="product-card" id="card-quincena">
+          <div class="product-content">
+            <div class="card-badge-row">
+              <span class="badge badge-purple">MOBILE & WEB APP</span>
+              <span class="badge badge-glass">FLUTTER ECOSYSTEM</span>
+            </div>
+
+            <h3 class="product-title">Quincena — Personal Finance & Paycheck Manager</h3>
+            <p class="product-desc">
+              A modern personal finance & bi-weekly paycheck manager built with Flutter. Helps users forecast income, control recurring subscriptions, analyze expense categories, and manage premium financial paywalls seamlessly.
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Bi-Weekly Paycheck Forecasting:</strong> Track income periods with custom spending limits.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Visual Expense Breakdown:</strong> Categorized charts and trend timelines.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Subscription & Paywall Hub:</strong> Integrated premium features, paywall screens, and expense alerts.</span>
+              </li>
+            </ul>
+
+            <div class="tech-tags">
+              <span class="tech-tag">Flutter 3.44</span>
+              <span class="tech-tag">Dart 3.12</span>
+              <span class="tech-tag">Drift SQLite</span>
+              <span class="tech-tag">Riverpod</span>
+              <span class="tech-tag">iOS & Android</span>
+            </div>
+
+            <button class="btn btn-outline btn-full modal-trigger" data-modal="modal-quincena" id="btn-open-quincena-modal">
+              <span>Explore Quincena Mobile Features</span>
+            </button>
+          </div>
+
+          <div class="product-media media-mobile">
+            <div class="mobile-frame">
+              <img src="assets/quincena.png" alt="Quincena Personal Finance App Interface" class="media-img" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Authentic Application Showcase (Replicating User App UIs) -->
+  <section class="section simulators-section" id="simulators">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">AUTHENTIC APPLICATION SHOWCASE</div>
+        <h2 class="section-title">Explore Application Interfaces</h2>
+        <p class="section-subtitle">High-fidelity recreations of KeyDrawzer production software platforms.</p>
+      </div>
+
+      <div class="sim-tab-bar">
+        <button class="sim-tab-btn active" data-sim="sim-driver" id="tab-btn-driver">
+          <span class="sim-icon">🚚</span>
+          <span>Driver Management (Report Comparator)</span>
+          <span class="sim-pill">Web App</span>
+        </button>
+        <button class="sim-tab-btn" data-sim="sim-quincena" id="tab-btn-quincena">
+          <span class="sim-icon">📱</span>
+          <span>Quincena (Paycheck Manager)</span>
+          <span class="sim-pill">Flutter App</span>
+        </button>
+      </div>
+
+      <div class="sim-display-window">
+
+        <!-- SHOWCASE 1: Driver Management (Matching User's Real App Design) -->
+        <div class="sim-panel active" id="sim-driver">
+          <div class="real-app-wrapper">
+
+            <!-- Deep Blue App Navbar (Matching Screenshot) -->
+            <div class="app-topbar">
+              <div class="app-brand-left">
+                <span class="truck-logo">🚚</span>
+                <span class="app-brand-title">Report Comparator</span>
+              </div>
+              <div class="app-nav-tabs">
+                <a class="app-tab active" href="#simulators">📊 Dashboard</a>
+                <a class="app-tab" href="#sandbox">🔍 Compare</a>
+                <a class="app-tab" href="#simulators">💲 Prices</a>
+                <a class="app-tab" href="#simulators">🗺️ Map</a>
+                <a class="app-tab" href="#simulators">🕒 History</a>
+                <a class="app-tab" href="#simulators">⚙️ Settings</a>
+              </div>
+              <div class="app-user-badge">
+                <span class="user-avatar">CG</span>
+                <span class="user-name">cgarcia</span>
+                <button class="btn-logout">Logout</button>
+              </div>
+            </div>
+
+            <!-- App Workspace Container (Matching Screenshot Structure) -->
+            <div class="app-workspace">
+              <!-- Top Title Row -->
+              <div class="workspace-head-row">
+                <div class="head-text">
+                  <h3 class="head-title">📊 Dashboard</h3>
+                  <p class="head-sub">Summary of imported comparisons and visits. Filter by period, distribution point or driver and export processed data.</p>
+                </div>
+                <button class="btn-compare-primary">+ Compare Reports</button>
+              </div>
+
+              <!-- Filter Card -->
+              <div class="app-card filter-card">
+                <div class="filter-group">
+                  <label class="filter-lbl">From</label>
+                  <input type="text" class="filter-input" value="07/21/2026">
+                </div>
+                <div class="filter-group">
+                  <label class="filter-lbl">To</label>
+                  <input type="text" class="filter-input" value="07/21/2026">
+                </div>
+                <div class="filter-group">
+                  <label class="filter-lbl">Distribution Point</label>
+                  <select class="filter-select">
+                    <option>All Distribution Points</option>
+                  </select>
+                </div>
+                <div class="filter-group">
+                  <label class="filter-lbl">Driver</label>
+                  <select class="filter-select">
+                    <option>All Fleet Drivers</option>
+                  </select>
+                </div>
+                <div class="filter-actions">
+                  <button class="btn-excel-export">⬇ Excel</button>
+                  <button class="btn-csv-export">⬇ CSV</button>
+                </div>
+              </div>
+
+              <!-- 7 Metric Cards Row (Matching Screenshot) -->
+              <div class="metrics-strip-7">
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">AUDIT CHECKS</span>
+                    <span class="stat-box-icon">🔍</span>
+                  </div>
+                  <div class="stat-box-num text-dark">24</div>
+                </div>
+
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">TRACKED VISITS</span>
+                    <span class="stat-box-icon">📋</span>
+                  </div>
+                  <div class="stat-box-num text-dark">1316</div>
+                </div>
+
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">REPORTED VOLUME</span>
+                    <span class="stat-box-icon">💵</span>
+                  </div>
+                  <div class="stat-box-num text-emerald">$12038.00</div>
+                </div>
+
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">REPORTS</span>
+                    <span class="stat-box-icon">📄</span>
+                  </div>
+                  <div class="stat-box-num text-dark">13</div>
+                </div>
+
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">FLEET DRIVERS</span>
+                    <span class="stat-box-icon">🚚</span>
+                  </div>
+                  <div class="stat-box-num text-blue">5</div>
+                </div>
+
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">LOW PRICES</span>
+                    <span class="stat-box-icon text-amber">⚠️</span>
+                  </div>
+                  <div class="stat-box-num text-pink">0</div>
+                </div>
+
+                <div class="stat-box-clean">
+                  <div class="stat-box-head">
+                    <span class="stat-box-title">TOTAL DIFFERENCE</span>
+                    <span class="stat-box-icon">Δ</span>
+                  </div>
+                  <div class="stat-box-num text-red">$0.00</div>
+                </div>
+              </div>
+
+              <!-- 2 Column Charts Grid (Matching Screenshot) -->
+              <div class="app-charts-grid">
+
+                <!-- Chart 1: Discrepancy Findings by Comparison -->
+                <div class="app-card chart-card">
+                  <div class="chart-title-block">
+                    <h4 class="c-title">Discrepancy Findings by Comparison</h4>
+                    <p class="c-sub">What to add, reconcile, or review per provider import batch.</p>
+                  </div>
+
+                  <div class="stacked-bar-container">
+                    <div class="stacked-col">
+                      <div class="col-bars">
+                        <div class="col-segment seg-orange" style="height: 45%;" title="Add: 140"></div>
+                        <div class="col-segment seg-red" style="height: 45%;" title="Reconcile: 140"></div>
+                      </div>
+                      <span class="col-label">2/7</span>
+                    </div>
+
+                    <div class="stacked-col">
+                      <div class="col-bars">
+                        <div class="col-segment seg-orange" style="height: 15%;" title="Add: 20"></div>
+                        <div class="col-segment seg-red" style="height: 15%;" title="Reconcile: 20"></div>
+                      </div>
+                      <span class="col-label">6/7</span>
+                    </div>
+
+                    <div class="stacked-col">
+                      <div class="col-bars">
+                        <div class="col-segment seg-orange" style="height: 50%;" title="Add: 320"></div>
+                        <div class="col-segment seg-red" style="height: 50%;" title="Reconcile: 320"></div>
+                      </div>
+                      <span class="col-label">13/7</span>
+                    </div>
+
+                    <div class="stacked-col">
+                      <div class="col-bars">
+                        <div class="col-segment seg-orange" style="height: 40%;" title="Add: 120"></div>
+                        <div class="col-segment seg-red" style="height: 40%;" title="Reconcile: 120"></div>
+                      </div>
+                      <span class="col-label">20/7</span>
+                    </div>
+                  </div>
+
+                  <div class="app-chart-legend">
+                    <span class="leg-pill"><span class="leg-box bg-orange"></span> Missing from Provider (Add)</span>
+                    <span class="leg-pill"><span class="leg-box bg-red"></span> Discrepancy (Reconcile)</span>
+                    <span class="leg-pill"><span class="leg-box bg-pink"></span> Low Price Warning</span>
+                  </div>
+                </div>
+
+                <!-- Chart 2: Visits by Service Category -->
+                <div class="app-card chart-card">
+                  <div class="chart-title-block">
+                    <h4 class="c-title">Visits by Service Category</h4>
+                    <p class="c-sub">Distribution between medical delivery, equipment retrieval, and transfer.</p>
+                  </div>
+
+                  <div class="donut-chart-real">
+                    <div class="donut-blue-circle">
+                      <span class="donut-inner-num">1,316</span>
+                    </div>
+                  </div>
+
+                  <div class="app-chart-legend flex-center">
+                    <span class="leg-pill"><span class="leg-box bg-blue"></span> Medical Delivery (Visita)</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SHOWCASE 2: Quincena Mobile App (Matching Flutter UI Spec) -->
+        <div class="sim-panel" id="sim-quincena">
+          <div class="quincena-real-layout">
+            <div class="mobile-frame-real">
+              <div class="flutter-phone-ui">
+                <div class="phone-status">
+                  <span>9:41</span>
+                  <span>📶 🔋</span>
+                </div>
+
+                <div class="flutter-appbar">
+                  <div class="brand-group">
+                    <div class="flutter-q-logo">Q</div>
+                    <span class="flutter-app-title">QUINCENA</span>
+                  </div>
+                  <span class="flutter-period-badge">Aug 14 – Aug 27</span>
+                </div>
+
+                <div class="flutter-card hero-budget-card">
+                  <div class="card-tag">Current Quincena Period</div>
+                  <div class="big-amount">$1,640.50</div>
+                  <div class="amount-sub">Remaining Budget</div>
+                  
+                  <div class="progress-bar-track">
+                    <div class="progress-bar-fill" style="width: 58%;"></div>
+                  </div>
+
+                  <div class="income-expense-row">
+                    <span class="inc-text">Income: $2,850.00</span>
+                    <span class="exp-text">Spent: $1,209.50</span>
+                  </div>
+                </div>
+
+                <div class="flutter-card">
+                  <div class="card-section-head">Budget Breakdown</div>
+                  <div class="flutter-cat-row">
+                    <span>🏠 Rent / Housing</span>
+                    <strong>$650.00 (35%)</strong>
+                  </div>
+                  <div class="flutter-cat-row">
+                    <span>🛒 Groceries</span>
+                    <strong>$295.10 (20%)</strong>
+                  </div>
+                  <div class="flutter-cat-row">
+                    <span>🍽️ Dining Out</span>
+                    <strong>$110.40 (15%)</strong>
+                  </div>
+                  <div class="flutter-cat-row">
+                    <span>🚌 Transport</span>
+                    <strong>$85.00 (15%)</strong>
+                  </div>
+                  <div class="flutter-cat-row">
+                    <span>💳 Subscriptions</span>
+                    <strong>$69.00 (5%)</strong>
+                  </div>
+                </div>
+
+                <div class="flutter-bottom-nav">
+                  <div class="nav-item active"><span>🏠</span><span>Home</span></div>
+                  <div class="nav-item"><span>📊</span><span>Budget</span></div>
+                  <div class="nav-item"><span>📈</span><span>Charts</span></div>
+                  <div class="nav-item"><span>💳</span><span>Paywall</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="quincena-info-side">
+              <h3 class="spec-title">Quincena Mobile Architecture</h3>
+              <p class="spec-desc">
+                Engineered for bi-weekly salary schedules ("quincenas"). Features a deterministic integer minor-unit financial calculation engine that guarantees zero floating point arithmetic errors.
+              </p>
+
+              <div class="spec-highlights">
+                <div class="s-card">
+                  <strong>⚡ Bi-Weekly & Semi-Monthly Schemes</strong>
+                  <span>Supports 1-year (24 period) budget projections with auto-close carry-over resolution.</span>
+                </div>
+                <div class="s-card">
+                  <strong>🔒 Off-Line First & SQLite Drift</strong>
+                  <span>All transactions auto-commit atomically with zero network delay or cloud dependency.</span>
+                </div>
+                <div class="s-card">
+                  <strong>🎨 Strict Two-Ink Design Tokens</strong>
+                  <span>Custom <code>MonoTokens</code> and <code>MonoPalette</code> dark/light elevation token system.</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline modal-trigger" data-modal="modal-quincena">Inspect Quincena Specifications</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Fuzzy Token-Matching Sandbox -->
+  <section class="section sandbox-section" id="sandbox">
+    <div class="section-container">
+      <div class="sandbox-card">
+        <div class="sandbox-header">
+          <div class="section-tag">LIVE ENGINE DEMO</div>
+          <h2 class="sandbox-title">Fuzzy Token-Matching Engine</h2>
+          <p class="sandbox-subtitle">
+            Transport provider reports often come with erratic formatting, misspelled medical units, or rearranged names. Try typing or selecting an unformatted string below to test our normalization algorithm in real time.
+          </p>
+        </div>
+
+        <div class="sandbox-grid">
+          <div class="sandbox-input-col">
+            <label class="form-label">Input Messy Provider String:</label>
+            <input type="text" id="fuzzy-input" class="form-input" value="DELIVERY METRO MED HUB 104" placeholder="Type a unit or facility name...">
+            
+            <div class="preset-buttons">
+              <span class="preset-lbl">Quick Presets:</span>
+              <button class="btn-preset" data-preset="DELIVERY METRO MED HUB 104">Metro Medical Hub</button>
+              <button class="btn-preset" data-preset="A. MERCER — ST JUDE CLIN">St. Jude Clinic</button>
+              <button class="btn-preset" data-preset="EASTSIDE LOGISTICS DEPOT SECTOR 2">Eastside Depot</button>
+            </div>
+          </div>
+
+          <div class="sandbox-output-col">
+            <div class="output-box">
+              <div class="out-row">
+                <span class="out-lbl">Normalized String Tokens:</span>
+                <span class="out-val code-text" id="out-tokens">["metro", "med", "hub", "104"]</span>
+              </div>
+              <div class="out-row">
+                <span class="out-lbl">Matched System Facility:</span>
+                <span class="out-val text-cyan font-bold" id="out-matched">METRO MEDICAL CENTER HUB #104</span>
+              </div>
+              <div class="out-row">
+                <span class="out-lbl">Pricing Zone Resolution:</span>
+                <span class="out-val text-emerald font-bold" id="out-zone">Inner Metro Zone ($15.00 USD)</span>
+              </div>
+              <div class="out-row">
+                <span class="out-lbl">Match Confidence Score:</span>
+                <span class="out-val text-indigo font-bold" id="out-score">98.4% (Token Subset Match)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Matrix -->
+  <section class="section capabilities-section" id="capabilities">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">MULTIDISCIPLINARY CAPABILITIES</div>
+        <h2 class="section-title">Core Engineering Capabilities</h2>
+        <p class="section-subtitle">We bridge clean frontend design, complex backend logic, mobile engineering, and data analytics.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon icon-indigo">📱</div>
+          <h3 class="service-title">Cross-Platform Mobile Engineering</h3>
+          <p class="service-desc">
+            Flutter 3.44 & React Native mobile applications. Features offline reactive Drift SQLite ORM, integer minor-unit financial engines, and subscription paywalls.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon icon-cyan">🗺️</div>
+          <h3 class="service-title">Geospatial GIS & Zone Pricing</h3>
+          <p class="service-desc">
+            Spatial analysis with Leaflet and Turf.js. Includes point-in-polygon routing, concentric radial donut zones, OSM geocoding caches, and zone pricing compliance.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon icon-purple">📄</div>
+          <h3 class="service-title">Multi-Format Document Parsers</h3>
+          <p class="service-desc">
+            Automated server-side parsers for multi-sheet Excel files (<code>xlsx</code>), CSV streams (<code>papaparse</code>), Word tables (<code>mammoth</code>), and PDF reconstructors (<code>pdf2json</code>).
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon icon-emerald">📊</div>
+          <h3 class="service-title">Analytics & ExcelJS Exports</h3>
+          <p class="service-desc">
+            Interactive Recharts web dashboards and server-side ExcelJS workbook generators with formatted currencies, auto-filters, and embedded PNG charts created via <code>@napi-rs/canvas</code>.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon icon-pink">⚡</div>
+          <h3 class="service-title">Fuzzy Matching & Normalization</h3>
+          <p class="service-desc">
+            Tolerant matching algorithms that eliminate manual audit work. Normalizes unformatted client names, transport units, and locations using Levenshtein distance & token subsets.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon icon-amber">🛡️</div>
+          <h3 class="service-title">Enterprise Cloud Architecture</h3>
+          <p class="service-desc">
+            Next.js 14 App Router, REST APIs, native SQLite transactions, sliding JWT session cookies, scrypt password hashing, and role-based access control (RBAC).
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Scope Calculator -->
+  <section class="section estimator-section" id="estimator">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">INTERACTIVE CALCULATOR</div>
+        <h2 class="section-title">Calculate Your Project Scope & Timeline</h2>
+        <p class="section-subtitle">Select your software requirements to receive an instant timeline, architecture recommendation, and deliverable specs.</p>
+      </div>
+
+      <div class="estimator-card">
+        <div class="estimator-form">
+          <div class="form-group">
+            <label class="form-label">1. Select Application Type</label>
+            <div class="radio-grid" id="project-type-options">
+              <label class="radio-card active">
+                <input type="radio" name="project_type" value="mobile" checked>
+                <div class="radio-content">
+                  <span class="radio-title">📱 Mobile Application</span>
+                  <span class="radio-sub">Flutter & Drift SQLite (Quincena style)</span>
+                </div>
+              </label>
+
+              <label class="radio-card">
+                <input type="radio" name="project_type" value="web">
+                <div class="radio-content">
+                  <span class="radio-title">💻 Enterprise Web Portal</span>
+                  <span class="radio-sub">Next.js 14 & GIS Audit (Driver Management)</span>
+                </div>
+              </label>
+
+              <label class="radio-card">
+                <input type="radio" name="project_type" value="saas">
+                <div class="radio-content">
+                  <span class="radio-title">☁️ Full SaaS Ecosystem</span>
+                  <span class="radio-sub">Web + Mobile + Cloud APIs</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">2. Select Required Core Modules</label>
+            <div class="checkbox-grid" id="module-options">
+              <label class="checkbox-card checked">
+                <input type="checkbox" name="module" value="auth" checked>
+                <span>Role-based Auth & JWT Sessions</span>
+              </label>
+              <label class="checkbox-card checked">
+                <input type="checkbox" name="module" value="dashboards" checked>
+                <span>Analytics & Dynamic Dashboards</span>
+              </label>
+              <label class="checkbox-card">
+                <input type="checkbox" name="module" value="fuzzy">
+                <span>Fuzzy Token Matcher & Normalizer</span>
+              </label>
+              <label class="checkbox-card">
+                <input type="checkbox" name="module" value="gis">
+                <span>Geospatial Leaflet & Turf.js Map</span>
+              </label>
+              <label class="checkbox-card">
+                <input type="checkbox" name="module" value="excel">
+                <span>Multi-Format Document Importers</span>
+              </label>
+              <label class="checkbox-card">
+                <input type="checkbox" name="module" value="paywall">
+                <span>Stripe / Subscription Paywall</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">3. UI/UX Design Style</label>
+            <div class="select-wrapper">
+              <select id="design-level" class="form-select">
+                <option value="sleek">KeyDrawzer Signature (Dark Obsidian & Glassmorphism)</option>
+                <option value="custom">Custom Corporate Brand System</option>
+                <option value="mono">Strict Two-Ink Monochrome (Quincena Style)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estimator Results Panel -->
+        <div class="estimator-results">
+          <h3 class="results-heading">Calculated Project Estimate</h3>
+
+          <div class="estimate-metric">
+            <span class="estimate-label">Estimated Development Time:</span>
+            <span class="estimate-value gradient-text" id="est-timeline">3 – 5 Weeks</span>
+          </div>
+
+          <div class="estimate-metric">
+            <span class="estimate-label">Recommended Architecture Stack:</span>
+            <span class="estimate-value-sub" id="est-stack">Flutter + Dart + Drift SQLite + Riverpod</span>
+          </div>
+
+          <div class="estimate-metric">
+            <span class="estimate-label">Engineering Team Allocation:</span>
+            <span class="estimate-value-sub" id="est-team">1 Lead Mobile Engineer, 1 UI/UX Specialist</span>
+          </div>
+
+          <div class="estimate-features-box">
+            <span class="box-title">Included Scope Deliverables:</span>
+            <ul id="est-deliverables-list" class="deliverables-list">
+              <li>Cross-platform iOS & Android mobile application</li>
+              <li>Role-based Auth & JWT Sessions</li>
+              <li>Analytics & Dynamic Dashboards</li>
+              <li>Production deployment setup</li>
+            </ul>
+          </div>
+
+          <button class="btn btn-gradient btn-full" id="btn-use-estimate">
+            <span>Send Inquiry With This Scope</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Consultation Section -->
+  <section class="section contact-section" id="contact">
+    <div class="section-container">
+      <div class="contact-card">
+        <div class="contact-info">
+          <div class="section-tag">START YOUR PROJECT</div>
+          <h2 class="contact-title">Let's Build Something Exceptional</h2>
+          <p class="contact-desc">
+            Have a custom software application, logistics portal, or mobile project requirement? Contact our engineering team directly.
+          </p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div>
+                <div class="info-label">Direct Inquiry Email</div>
+                <a href="mailto:contact@keydrawzer.com" class="info-value">contact@keydrawzer.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">🌐</div>
+              <div>
+                <div class="info-label">Studio Domain</div>
+                <a href="https://keydrawzer.com" class="info-value">keydrawzer.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">⏱️</div>
+              <div>
+                <div class="info-label">Response Guarantee</div>
+                <div class="info-value">Within 24 Hours</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h3 class="form-title">Send Project Scope</h3>
+
+          <div class="form-group">
+            <label for="contact-name" class="form-label">Full Name</label>
+            <input type="text" id="contact-name" class="form-input" placeholder="e.g. Carlos Garcia" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email" class="form-label">Email Address</label>
+            <input type="email" id="contact-email" class="form-input" placeholder="carlos@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-subject" class="form-label">Project Type</label>
+            <select id="contact-subject" class="form-select">
+              <option value="driver_management">Driver Management / Logistics Web Platform</option>
+              <option value="quincena">Quincena / Mobile App Architecture</option>
+              <option value="custom_web">Custom Enterprise Web Application</option>
+              <option value="general">General Software Engineering Consultation</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message" class="form-label">Project Details & Objectives</label>
+            <textarea id="contact-message" class="form-textarea" rows="4" placeholder="Describe your project, timeline, and key requirements..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gradient btn-full" id="btn-submit-contact">
+            <span>Send Scope to KeyDrawzer</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-brand">
+          <span class="brand-text">KEY<span class="brand-highlight">DRAWZER</span></span>
+        </a>
+        <p class="footer-tagline">Multidisciplinary provider of software applications, websites, and digital engineering.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-heading">Applications</div>
+          <a href="https://drivermanagement.keydrawzer.com" target="_blank">Driver Management</a>
+          <a href="#products">Quincena Mobile App</a>
+          <a href="#capabilities">Custom Enterprise SaaS</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading">Capabilities</div>
+          <a href="#capabilities">Mobile Engineering</a>
+          <a href="#capabilities">Geospatial GIS & Pricing</a>
+          <a href="#sandbox">Fuzzy Token Matching</a>
+          <a href="#estimator">Scope Estimator</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading">Connect</div>
+          <a href="#contact">Contact Support</a>
+          <a href="mailto:contact@keydrawzer.com">contact@keydrawzer.com</a>
+          <a href="https://keydrawzer.com">keydrawzer.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 KeyDrawzer. All rights reserved. Architected with high-performance Web standards.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modals -->
+  
+  <!-- Modal 1: Driver Management -->
+  <div class="modal" id="modal-driver" aria-hidden="true">
+    <div class="modal-overlay" data-close-modal></div>
+    <div class="modal-container">
+      <button class="modal-close" data-close-modal aria-label="Close Modal">&times;</button>
+      <div class="modal-header">
+        <span class="badge badge-cyan">ENTERPRISE PLATFORM SPECIFICATIONS</span>
+        <h3 class="modal-title">Driver Management — Report Comparator</h3>
+        <a href="https://drivermanagement.keydrawzer.com" target="_blank" class="modal-url">drivermanagement.keydrawzer.com ↗</a>
+      </div>
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <img src="assets/drivermanagement.png" alt="Driver Management Dashboard Interface" class="modal-img">
+        </div>
+        <div class="modal-text">
+          <h4>Technical Specifications</h4>
+          <p>
+            An enterprise fleet management & report comparison platform engineered for distribution networks, driver route verification, automated visit audits, pricing compliance, and discrepancy detection.
+          </p>
+
+          <div class="modal-grid-stats">
+            <div class="m-stat">
+              <strong>Fuzzy Matching Engine</strong>
+              <span>Tolerant token subset matching + Levenshtein distance algorithm (<code>src/lib/matching.ts</code>).</span>
+            </div>
+            <div class="m-stat">
+              <strong>Multi-Format Parsing</strong>
+              <span>Native parsers for Excel (<code>xlsx</code>), CSV (<code>papaparse</code>), Word (<code>mammoth</code>), and PDF (<code>pdf2json</code>).</span>
+            </div>
+            <div class="m-stat">
+              <strong>Geospatial Donut Zones</strong>
+              <span>Leaflet map + Turf.js concentric radial bands and geocoding cache.</span>
+            </div>
+            <div class="m-stat">
+              <strong>ExcelJS & Canvas Charts</strong>
+              <span>Server-side Excel generation with custom styling, auto-filters, and embedded PNG charts.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Quincena -->
+  <div class="modal" id="modal-quincena" aria-hidden="true">
+    <div class="modal-overlay" data-close-modal></div>
+    <div class="modal-container">
+      <button class="modal-close" data-close-modal aria-label="Close Modal">&times;</button>
+      <div class="modal-header">
+        <span class="badge badge-purple">FLUTTER MOBILE ARCHITECTURE</span>
+        <h3 class="modal-title">Quincena — Personal Finance Engine</h3>
+      </div>
+      <div class="modal-body modal-body-flex">
+        <div class="modal-img-wrap modal-img-mobile">
+          <img src="assets/quincena.png" alt="Quincena App UI" class="modal-img">
+        </div>
+        <div class="modal-text">
+          <h4>Architecture & Product Specs</h4>
+          <p>
+            Quincena is tailored around bi-weekly salary schedules ("quincenas").
+          </p>
+          <ul class="modal-bullets">
+            <li><strong>Integer Minor Units:</strong> All financial arithmetic performed in integer minor units (cents) to guarantee zero float precision loss.</li>
+            <li><strong>Atomic Period Close:</strong> BR-P4 compliant carry-over resolution commits in one atomic SQLite transaction.</li>
+            <li><strong>Two-Ink Design System:</strong> Strict monochrome tokens (<code>MonoTokens</code>) supporting light/dark theme pair swaps.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✅</span>
+    <span class="toast-message" id="toast-message">Message sent successfully!</span>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
